@@ -5,6 +5,7 @@ import { DiwaliPujaSection } from "@/components/home/DiwaliPujaSection";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { PujaProcess } from "@/components/home/PujaProcess";
 import { ServicesSection } from "@/components/home/ServicesSection";
+import { PujaVideosSection } from "@/components/home/PujaVideosSection";
 import { Testimonials } from "@/components/home/Testimonials";
 import { BookingSection } from "@/components/home/BookingSection";
 import { StatisticsCounter } from "@/components/home/StatisticsCounter";
@@ -49,6 +50,9 @@ export default function HomePage() {
 
       {/* Our 10 Puja Services */}
       <ServicesSection />
+
+      {/* Puja Ceremony Videos */}
+      <PujaVideosSection />
 
       {/* Devotee Testimonials */}
       <Testimonials />

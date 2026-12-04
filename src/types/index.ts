@@ -56,6 +56,13 @@ export interface GalleryItem {
   aspectRatio?: "square" | "portrait" | "landscape";
 }
 
+export interface PujaVideo {
+  id: string;
+  title: string;
+  videoUrl: string;
+  description: string;
+}
+
 export interface BookingFormData {
   fullName: string;
   mobileNumber: string;

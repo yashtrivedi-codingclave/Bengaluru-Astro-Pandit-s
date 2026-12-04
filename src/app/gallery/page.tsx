@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { GalleryLightbox } from "@/components/shared/GalleryLightbox";
+import { PujaVideoGrid } from "@/components/shared/PujaVideoGrid";
 import { galleryItems } from "@/data/gallery";
 import { siteConfig } from "@/config/site";
 import { CornerOrnament, DiyaIcon } from "@/components/shared/SacredIcons";
@@ -51,6 +52,14 @@ export default function GalleryPage() {
       {/* Gallery Section */}
       <section className="py-14 sm:py-20 px-4 sm:px-6 max-w-[1240px] mx-auto">
         <GalleryLightbox items={galleryItems} />
+      </section>
+
+      {/* Puja Videos */}
+      <section className="pb-14 sm:pb-20 px-4 sm:px-6 max-w-[1240px] mx-auto">
+        <h2 className="text-2xl sm:text-3xl font-extrabold font-serif text-[#7b1828] text-center mb-8">
+          Puja Videos
+        </h2>
+        <PujaVideoGrid />
       </section>
     </main>
   );
