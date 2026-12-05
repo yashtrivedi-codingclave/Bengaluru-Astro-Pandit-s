@@ -1,7 +1,12 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, MessageCircle, Phone } from "lucide-react";
 import { PujaVideoGrid } from "@/components/shared/PujaVideoGrid";
+import { siteConfig } from "@/config/site";
+import { generateQuickWhatsAppUrl } from "@/lib/whatsapp";
+
+const contactButtonClass =
+  "inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold text-white shadow-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#7b1828]";
 
 export function PujaVideosSection() {
   return (
@@ -23,7 +28,26 @@ export function PujaVideosSection() {
 
         <PujaVideoGrid />
 
-        <div className="flex justify-center mt-10">
+        <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row">
+          <a
+            href={`tel:${siteConfig.contact.phone}`}
+            className={`${contactButtonClass} bg-[#7b1828] hover:bg-[#5a1020]`}
+          >
+            <Phone className="size-4" aria-hidden="true" />
+            Call Now
+          </a>
+          <a
+            href={generateQuickWhatsAppUrl()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`${contactButtonClass} bg-[#137343] hover:bg-[#0e5833]`}
+          >
+            <MessageCircle className="size-4" aria-hidden="true" />
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div className="mt-4 flex justify-center">
           <Link
             href="/gallery"
             className="inline-flex items-center justify-center gap-1.5 text-sm font-bold text-[#7b1828] hover:text-[#b3002d] hover:underline px-4 py-3"
